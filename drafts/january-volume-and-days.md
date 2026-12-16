@@ -177,3 +177,14 @@ or texts registrants before the class is not on record. Every point of show rate
 
 **Weakest reading:** one year's attendance (9 households) sets the 0.75. The odds are exact arithmetic on a
 small-sample rate.
+
+**Update, same day (Justin, 2026-12-16):** *"I'm fine with 14,800. What if we changed the age range versus going up in
+dollars. Going over 2M really isn't my sweet spot on signups."* **Budget of about $14,800 approved.** Keep the
+$1.99M net-worth cap; reach ~20,000 by widening age instead.
+- **Recommended ask: ages 52 to 70** at the same filters (15 miles; IPA and net worth both $100K to $1.99M; one per
+  address; no ethnicity exclusion). 66 to 70 are early retirees, whom every NKU piece has invited ("those in the
+  early stages of retirement"); the 2020 piece said "between the ages of 50 and 70". Ask for 50 to 51 as a
+  separate line, to add only if 52 to 70 falls short.
+- **Not known:** how 66 to 70 respond against 52 to 65. No age data on past registrants is on record.
+- Note for Justin: the dropped 4,646 had **net worth** over $2M, mostly home equity; their investable assets were
+  still under $2M. His call stands either way.
