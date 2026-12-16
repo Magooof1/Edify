@@ -150,3 +150,30 @@ Source: `reference/lists/` (count file and README). Ages 52 to 65, 15 miles of N
   directly; no agent handles that file.
 - **The odds caveat stands, and gets one more line:** the 2023 rate was earned on a list whose selection is not
   on record. If it was $250K+, a $100K floor pulls differently, direction unknown.
+
+## The target changed: 12 in the room (Justin, 2026-12-16)
+
+Justin: *"I want 12 in the room."* **The 14,000 above was sized for 12 signed up, not 12 attending.** At 2023's
+attended rate (9 attended on ~12,000 pieces = 0.75 per 1,000), combined across Tuesday and Saturday:
+
+| Pieces | Expected attending | Chance of 12 attending |
+|---|---|---|
+| 14,000 | 10.5 | 36% |
+| 17,440 | 13.1 | 65% |
+| **20,000** | **15.0** | **82%** |
+| 22,000 | 16.5 | 90% |
+
+**Recommendation: about 20,000 pieces.** The dual-verified list stops at 17,440, so:
+1. Ask the vendor to lift the $1.99M net-worth cap (keep IPA $100K to $1.99M, net worth $100K and up). On the
+   October count that is 17,440 + 4,646 = **22,086**, before the ethnicity exclusion is removed (which adds more).
+2. Mail 20,000 of it, dropping from the $100K to $249K IPA band first, as before.
+3. Do not widen past 15 miles before using those households.
+
+**Cost:** 20,000 x $0.61 = $12,200 print and postage + $2,600 list ($130 per 1,000) = **about $14,800**, against
+about $10,360 for 14,000. Justin has said he covers the difference above $7K; the size of the difference is new.
+
+**The cheaper lever, unpriced:** show rate. 2023: Saturday 78% (7 of 9), Tuesday 50% (2 of 4). Whether Justin calls
+or texts registrants before the class is not on record. Every point of show rate is worth pieces not mailed.
+
+**Weakest reading:** one year's attendance (9 households) sets the 0.75. The odds are exact arithmetic on a
+small-sample rate.
